@@ -1,0 +1,149 @@
+/* ==========================================================================
+   BYTEHEARTS DESIGN SYSTEM & BASE STYLES
+   ========================================================================== */
+
+:root {
+  /* Curated Premium HSL Palette */
+  --bg-dark: 226 23% 5%;
+  --bg-card: 226 20% 9%;
+  --border-glow: 260 85% 65%;
+  --accent-glow: 270 90% 60%;
+  
+  --text-pure: #ffffff;
+  --text-high: #f1f3f9;
+  --text-muted: #8c9bb4;
+  --text-dimmed: #5e6b82;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-title: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Global Animations */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: hsl(var(--bg-dark));
+  background-image: 
+    radial-gradient(circle at 10% 20%, hsla(263, 60%, 15%, 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, hsla(215, 60%, 12%, 0.4) 0%, transparent 40%);
+  color: var(--text-high);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+  border: 2px solid hsl(var(--bg-dark));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsla(var(--border-glow), 0.4);
+}
+
+/* Global Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+  color: var(--text-pure);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Glassmorphism Global Rule */
+.glass-panel {
+  background: rgba(14, 16, 26, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Rich Response Styling rules */
+.rag-response-content {
+  color: var(--text-high);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.rag-response-content h3 {
+  font-size: 1.15rem;
+  margin: 18px 0 8px;
+  color: #bf8eff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 4px;
+}
+
+.rag-response-content h4 {
+  font-size: 1rem;
+  margin: 14px 0 6px;
+  color: var(--text-pure);
+}
+
+.rag-response-content ul, .rag-response-content ol {
+  margin: 10px 0 16px 20px;
+}
+
+.rag-response-content li {
+  margin-bottom: 6px;
+}
+
+.rag-response-content code {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #fca5a5;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.rag-response-content pre {
+  margin: 14px 0;
+  background: rgba(6, 7, 12, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 14px;
+  overflow-x: auto;
+}
+
+.rag-response-content pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+  font-size: 0.85rem;
+  color: #e2e8f0;
+}
+
+.rag-response-content strong {
+  color: var(--text-pure);
+  font-weight: 600;
+}
+
+.rag-response-content blockquote {
+  border-left: 3px solid #bf8eff;
+  padding-left: 14px;
+  margin: 12px 0;
+  color: var(--text-muted);
+  font-style: italic;
+}
